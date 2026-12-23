@@ -1,0 +1,1905 @@
+{
+ "collecte": "2026-12-23",
+ "depuis": "2025-06-23",
+ "pays": "FR",
+ "source": "Open Prices (Open Food Facts)",
+ "licence": "ODbL",
+ "seuils": {
+  "releves": 20,
+  "magasins": 5,
+  "ecart_q3_q1": 2.5
+ },
+ "items": [
+  {
+   "tag": "en:onions",
+   "unit": "kg",
+   "g_par_piece": 110.0,
+   "n": 36,
+   "magasins": 21,
+   "complet": true,
+   "ingredients": [
+    "oignon",
+    "oignons"
+   ],
+   "price": 2.595,
+   "q1": 1.815,
+   "q3": 3.5,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:eggs",
+   "unit": "piece",
+   "g_par_piece": null,
+   "n": 255,
+   "magasins": 80,
+   "complet": true,
+   "ingredients": [
+    "œufs",
+    "œuf",
+    "jaunes d'œufs",
+    "jaune d'œuf"
+   ],
+   "price": 0.37,
+   "q1": 0.279,
+   "q3": 0.474,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:butters",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 276,
+   "magasins": 52,
+   "complet": true,
+   "ingredients": [
+    "beurre"
+   ],
+   "price": 11.14,
+   "q1": 9.56,
+   "q3": 13.0,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:olive-oils",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 268,
+   "magasins": 72,
+   "complet": true,
+   "ingredients": [
+    "huile d'olive"
+   ],
+   "price": 13.32,
+   "q1": 10.538,
+   "q3": 16.715,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:potatoes",
+   "unit": "kg",
+   "g_par_piece": 150.0,
+   "n": 110,
+   "magasins": 50,
+   "complet": true,
+   "ingredients": [
+    "pommes de terre",
+    "pomme de terre"
+   ],
+   "price": 1.99,
+   "q1": 1.5,
+   "q3": 2.652,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:garlic",
+   "unit": "kg",
+   "g_par_piece": 5.0,
+   "n": 32,
+   "magasins": 24,
+   "complet": true,
+   "ingredients": [
+    "ail",
+    "gousse d'ail"
+   ],
+   "price": 13.945,
+   "q1": 10.49,
+   "q3": 15.673,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:semi-skimmed-milks",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 226,
+   "magasins": 47,
+   "complet": true,
+   "ingredients": [
+    "lait"
+   ],
+   "price": 1.62,
+   "q1": 1.2,
+   "q3": 2.292,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:white-sugars",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 80,
+   "magasins": 26,
+   "complet": true,
+   "ingredients": [
+    "sucre"
+   ],
+   "price": 1.035,
+   "q1": 0.874,
+   "q3": 1.99,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:lemons",
+   "unit": "kg",
+   "g_par_piece": 120.0,
+   "n": 73,
+   "magasins": 46,
+   "complet": true,
+   "ingredients": [
+    "citron",
+    "citrons"
+   ],
+   "price": 3.99,
+   "q1": 3.815,
+   "q3": 4.99,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cremes-fraiches",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 276,
+   "magasins": 48,
+   "complet": true,
+   "ingredients": [
+    "crème fraîche"
+   ],
+   "price": 5.0,
+   "q1": 3.9,
+   "q3": 7.551,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:sunflower-oils",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 82,
+   "magasins": 32,
+   "complet": true,
+   "ingredients": [
+    "huile de tournesol",
+    "huile"
+   ],
+   "price": 1.965,
+   "q1": 1.62,
+   "q3": 3.038,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:tomato-pulps",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 50,
+   "magasins": 33,
+   "complet": true,
+   "ingredients": [
+    "tomates concassées",
+    "tomate concassée",
+    "tomates concassées en boîte"
+   ],
+   "price": 3.938,
+   "q1": 2.327,
+   "q3": 5.669,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:carrots",
+   "unit": "kg",
+   "g_par_piece": 100.0,
+   "n": 117,
+   "magasins": 58,
+   "complet": true,
+   "ingredients": [
+    "carotte",
+    "carottes"
+   ],
+   "price": 1.99,
+   "q1": 1.89,
+   "q3": 2.645,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:wheat-flours",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 159,
+   "magasins": 57,
+   "complet": true,
+   "ingredients": [
+    "farine de blé",
+    "farine"
+   ],
+   "price": 1.49,
+   "q1": 0.97,
+   "q3": 2.15,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:long-grain-rices",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 70,
+   "magasins": 26,
+   "complet": true,
+   "ingredients": [
+    "riz",
+    "riz long",
+    "riz"
+   ],
+   "price": 1.848,
+   "q1": 1.29,
+   "q3": 3.067,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:tomatoes",
+   "unit": "kg",
+   "g_par_piece": 120.0,
+   "n": 157,
+   "magasins": 77,
+   "complet": true,
+   "ingredients": [
+    "tomate",
+    "tomates"
+   ],
+   "price": 3.99,
+   "q1": 2.89,
+   "q3": 5.49,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:chicken-breasts",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 22,
+   "magasins": 13,
+   "complet": true,
+   "ingredients": [
+    "blanc de poulet"
+   ],
+   "price": 12.3,
+   "q1": 10.925,
+   "q3": 14.243,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cinnamon",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 58,
+   "magasins": 36,
+   "complet": true,
+   "ingredients": [
+    "cannelle",
+    "cannelle en poudre"
+   ],
+   "price": 52.0,
+   "q1": 32.891,
+   "q3": 84.056,
+   "statut": "prix trop dispersés"
+  },
+  {
+   "tag": "en:leavening-agents",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 0,
+   "magasins": 0,
+   "complet": true,
+   "ingredients": [
+    "levure chimique"
+   ],
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:plain-yogurts",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 129,
+   "magasins": 43,
+   "complet": true,
+   "ingredients": [
+    "yaourt nature"
+   ],
+   "price": 2.48,
+   "q1": 1.815,
+   "q3": 3.18,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cumin",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 73,
+   "magasins": 40,
+   "complet": true,
+   "ingredients": [
+    "cumin"
+   ],
+   "price": 79.846,
+   "q1": 65.327,
+   "q3": 94.597,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:ground-beef-steaks",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 235,
+   "magasins": 46,
+   "complet": true,
+   "ingredients": [
+    "bœuf haché",
+    "viande de bœuf hachée",
+    "viande hachée de bœuf"
+   ],
+   "price": 18.977,
+   "q1": 15.53,
+   "q3": 22.76,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:sweet-peppers+en:green-peppers+en:red-peppers",
+   "unit": "kg",
+   "g_par_piece": 160.0,
+   "n": 12,
+   "magasins": 9,
+   "complet": true,
+   "ingredients": [
+    "poivron",
+    "poivrons",
+    "poivron rouge",
+    "poivrons rouges",
+    "poivron vert"
+   ],
+   "price": 4.57,
+   "q1": 3.57,
+   "q3": 7.613,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:lardons",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 185,
+   "magasins": 40,
+   "complet": true,
+   "ingredients": [
+    "lardons",
+    "lardons fumés"
+   ],
+   "price": 10.7,
+   "q1": 6.75,
+   "q3": 13.133,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:mustards",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 231,
+   "magasins": 42,
+   "complet": true,
+   "ingredients": [
+    "moutarde"
+   ],
+   "price": 8.45,
+   "q1": 6.467,
+   "q3": 10.541,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cucumbers",
+   "unit": "piece",
+   "g_par_piece": null,
+   "n": 82,
+   "magasins": 46,
+   "complet": true,
+   "ingredients": [
+    "concombre"
+   ],
+   "price": 1.49,
+   "q1": 1.29,
+   "q3": 1.95,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:paprika",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 33,
+   "magasins": 26,
+   "complet": true,
+   "ingredients": [
+    "paprika",
+    "paprika doux"
+   ],
+   "price": 66.25,
+   "q1": 43.55,
+   "q3": 82.5,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:soy-sauces",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 174,
+   "magasins": 49,
+   "complet": true,
+   "ingredients": [
+    "sauce soja"
+   ],
+   "price": 18.531,
+   "q1": 14.19,
+   "q3": 24.682,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:tomato-pastes",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 92,
+   "magasins": 29,
+   "complet": true,
+   "ingredients": [
+    "concentré de tomate",
+    "concentré de tomates"
+   ],
+   "price": 8.179,
+   "q1": 4.75,
+   "q3": 10.124,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:parmigiano-reggiano",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 50,
+   "magasins": 18,
+   "complet": true,
+   "ingredients": [
+    "parmesan"
+   ],
+   "price": 31.45,
+   "q1": 25.01,
+   "q3": 33.575,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:salts",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 62,
+   "magasins": 27,
+   "complet": true,
+   "ingredients": [
+    "sel",
+    "gros sel"
+   ],
+   "price": 3.96,
+   "q1": 2.3,
+   "q3": 5.41,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:apples",
+   "unit": "kg",
+   "g_par_piece": 150.0,
+   "n": 128,
+   "magasins": 62,
+   "complet": true,
+   "ingredients": [
+    "pomme",
+    "pommes"
+   ],
+   "price": 2.99,
+   "q1": 2.528,
+   "q3": 3.49,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:grated-cheese",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 225,
+   "magasins": 47,
+   "complet": true,
+   "ingredients": [
+    "fromage râpé",
+    "emmental râpé",
+    "gruyère râpé"
+   ],
+   "price": 9.0,
+   "q1": 7.98,
+   "q3": 12.333,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:white-wines",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 39,
+   "magasins": 25,
+   "complet": true,
+   "ingredients": [
+    "vin blanc",
+    "vin blanc sec"
+   ],
+   "price": 9.533,
+   "q1": 6.333,
+   "q3": 11.36,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:chicken-thighs+en:chicken-drumsticks",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 9,
+   "magasins": 5,
+   "complet": true,
+   "ingredients": [
+    "cuisses de poulet",
+    "cuisse de poulet"
+   ],
+   "price": 4.69,
+   "q1": 4.14,
+   "q3": 6.382,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:shortcrust-pastry",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 50,
+   "magasins": 29,
+   "complet": true,
+   "ingredients": [
+    "pâte brisée"
+   ],
+   "price": 6.674,
+   "q1": 5.174,
+   "q3": 9.135,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:rolled-oats",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 98,
+   "magasins": 54,
+   "complet": true,
+   "ingredients": [
+    "flocons d'avoine"
+   ],
+   "price": 3.968,
+   "q1": 3.227,
+   "q3": 5.5,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:zucchini",
+   "unit": "kg",
+   "g_par_piece": 200.0,
+   "n": 74,
+   "magasins": 44,
+   "complet": true,
+   "ingredients": [
+    "courgette",
+    "courgettes"
+   ],
+   "price": 2.61,
+   "q1": 1.99,
+   "q3": 3.213,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:wine-vinegars",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 87,
+   "magasins": 37,
+   "complet": true,
+   "ingredients": [
+    "vinaigre",
+    "vinaigre de vin",
+    "vinaigre de vin rouge"
+   ],
+   "price": 4.96,
+   "q1": 3.96,
+   "q3": 6.12,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:red-onions",
+   "unit": "kg",
+   "g_par_piece": 110.0,
+   "n": 46,
+   "magasins": 30,
+   "complet": true,
+   "ingredients": [
+    "oignon rouge"
+   ],
+   "price": 3.26,
+   "q1": 2.89,
+   "q3": 4.04,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:pork-sausages",
+   "unit": "kg",
+   "g_par_piece": 70.0,
+   "n": 20,
+   "magasins": 9,
+   "complet": true,
+   "ingredients": [
+    "saucisse de porc"
+   ],
+   "price": 11.76,
+   "q1": 11.208,
+   "q3": 15.141,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:green-peas",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 183,
+   "magasins": 43,
+   "complet": true,
+   "ingredients": [
+    "petits pois",
+    "petits pois surgelés"
+   ],
+   "price": 4.66,
+   "q1": 3.393,
+   "q3": 7.214,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cabbages",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 5,
+   "magasins": 5,
+   "complet": true,
+   "ingredients": [
+    "chou vert",
+    "chou blanc",
+    "chou"
+   ],
+   "price": 4.68,
+   "q1": 1.8,
+   "q3": 5.925,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:fromages-blancs",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 0,
+   "magasins": 0,
+   "complet": true,
+   "ingredients": [
+    "fromage blanc"
+   ],
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:honeys",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 269,
+   "magasins": 54,
+   "complet": true,
+   "ingredients": [
+    "miel"
+   ],
+   "price": 17.0,
+   "q1": 11.86,
+   "q3": 21.532,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cheddar-cheese",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 72,
+   "magasins": 27,
+   "complet": true,
+   "ingredients": [
+    "cheddar",
+    "cheddar râpé"
+   ],
+   "price": 18.719,
+   "q1": 16.413,
+   "q3": 23.117,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:black-olives",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 90,
+   "magasins": 47,
+   "complet": true,
+   "ingredients": [
+    "olives noires"
+   ],
+   "price": 12.987,
+   "q1": 7.817,
+   "q3": 16.424,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:white-hams",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 162,
+   "magasins": 49,
+   "complet": true,
+   "ingredients": [
+    "jambon blanc"
+   ],
+   "price": 18.615,
+   "q1": 13.857,
+   "q3": 25.393,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:mayonnaises",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 231,
+   "magasins": 47,
+   "complet": true,
+   "ingredients": [
+    "mayonnaise"
+   ],
+   "price": 7.447,
+   "q1": 5.556,
+   "q3": 10.042,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:spaghetti",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 197,
+   "magasins": 58,
+   "complet": true,
+   "ingredients": [
+    "spaghetti"
+   ],
+   "price": 2.02,
+   "q1": 1.35,
+   "q3": 2.9,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:feta",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 58,
+   "magasins": 31,
+   "complet": true,
+   "ingredients": [
+    "feta"
+   ],
+   "price": 17.283,
+   "q1": 12.267,
+   "q3": 21.45,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:celery",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 2,
+   "magasins": 2,
+   "complet": true,
+   "ingredients": [
+    "céleri branche"
+   ],
+   "price": 3.77,
+   "q1": 1.94,
+   "q3": 5.6,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:sliced-breads",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 163,
+   "magasins": 48,
+   "complet": true,
+   "ingredients": [
+    "pain de mie"
+   ],
+   "price": 3.8,
+   "q1": 2.74,
+   "q3": 4.96,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:green-beans",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 266,
+   "magasins": 69,
+   "complet": true,
+   "ingredients": [
+    "haricots verts"
+   ],
+   "price": 5.928,
+   "q1": 4.364,
+   "q3": 9.739,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:mushrooms",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 33,
+   "magasins": 23,
+   "complet": true,
+   "ingredients": [
+    "champignons",
+    "champignons de paris"
+   ],
+   "price": 7.99,
+   "q1": 5.99,
+   "q3": 12.5,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:lettuces",
+   "unit": "piece",
+   "g_par_piece": null,
+   "n": 69,
+   "magasins": 28,
+   "complet": true,
+   "ingredients": [
+    "salade",
+    "salade verte"
+   ],
+   "price": 1.39,
+   "q1": 1.29,
+   "q3": 1.5,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:pickles",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 41,
+   "magasins": 19,
+   "complet": true,
+   "ingredients": [
+    "cornichons"
+   ],
+   "price": 7.297,
+   "q1": 4.928,
+   "q3": 9.795,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:spinachs",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 78,
+   "magasins": 34,
+   "complet": true,
+   "ingredients": [
+    "épinards"
+   ],
+   "price": 3.165,
+   "q1": 2.237,
+   "q3": 3.822,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:leeks",
+   "unit": "kg",
+   "g_par_piece": 200.0,
+   "n": 50,
+   "magasins": 32,
+   "complet": true,
+   "ingredients": [
+    "poireau",
+    "poireaux"
+   ],
+   "price": 2.99,
+   "q1": 2.565,
+   "q3": 3.718,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:dry-pastas",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 250,
+   "magasins": 40,
+   "complet": true,
+   "ingredients": [
+    "pâtes",
+    "petites pâtes",
+    "macaronis",
+    "penne"
+   ],
+   "price": 3.08,
+   "q1": 2.04,
+   "q3": 4.376,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:maple-syrups",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 29,
+   "magasins": 19,
+   "complet": true,
+   "ingredients": [
+    "sirop d'érable"
+   ],
+   "price": 22.8,
+   "q1": 19.217,
+   "q3": 29.58,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:green-lentils",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 145,
+   "magasins": 60,
+   "complet": true,
+   "ingredients": [
+    "lentilles vertes",
+    "lentilles",
+    "lentilles brunes"
+   ],
+   "price": 3.98,
+   "q1": 3.32,
+   "q3": 6.96,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:mozzarella",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 163,
+   "magasins": 58,
+   "complet": true,
+   "ingredients": [
+    "mozzarella"
+   ],
+   "price": 8.24,
+   "q1": 6.851,
+   "q3": 10.475,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:ginger",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 40,
+   "magasins": 31,
+   "complet": true,
+   "ingredients": [
+    "gingembre"
+   ],
+   "price": 6.99,
+   "q1": 4.99,
+   "q3": 8.785,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:beef",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 8,
+   "magasins": 5,
+   "complet": true,
+   "ingredients": [
+    "bœuf à braiser",
+    "paleron de bœuf",
+    "bœuf à bouillir"
+   ],
+   "price": 21.6,
+   "q1": 15.315,
+   "q3": 25.519,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:minced-pork",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 0,
+   "magasins": 0,
+   "complet": true,
+   "ingredients": [
+    "porc haché",
+    "viande de porc hachée"
+   ],
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:breads",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 33,
+   "magasins": 17,
+   "complet": true,
+   "ingredients": [
+    "pain",
+    "pain de campagne",
+    "pain complet",
+    "pain rassis",
+    "chapelure"
+   ],
+   "price": 7.255,
+   "q1": 4.06,
+   "q3": 9.704,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:chickpeas",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 186,
+   "magasins": 66,
+   "complet": true,
+   "ingredients": [
+    "pois chiches cuits",
+    "pois chiches",
+    "pois chiches en boîte"
+   ],
+   "price": 4.078,
+   "q1": 2.917,
+   "q3": 7.187,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:emmentaler",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 113,
+   "magasins": 30,
+   "complet": true,
+   "ingredients": [
+    "emmental"
+   ],
+   "price": 11.312,
+   "q1": 8.934,
+   "q3": 16.29,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:aubergines",
+   "unit": "kg",
+   "g_par_piece": 300.0,
+   "n": 45,
+   "magasins": 26,
+   "complet": true,
+   "ingredients": [
+    "aubergine",
+    "aubergines"
+   ],
+   "price": 4.6,
+   "q1": 2.92,
+   "q3": 4.895,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:powdered-sugars",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 15,
+   "magasins": 9,
+   "complet": true,
+   "ingredients": [
+    "sucre glace"
+   ],
+   "price": 3.56,
+   "q1": 2.8,
+   "q3": 3.98,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:baker-s-yeast",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 37,
+   "magasins": 24,
+   "complet": true,
+   "ingredients": [
+    "levure de boulanger",
+    "levure boulangère"
+   ],
+   "price": 25.455,
+   "q1": 18.81,
+   "q3": 36.213,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:tomato-purees",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 44,
+   "magasins": 29,
+   "complet": true,
+   "ingredients": [
+    "passata de tomates",
+    "coulis de tomate"
+   ],
+   "price": 3.507,
+   "q1": 2.376,
+   "q3": 5.375,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:oregano",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 31,
+   "magasins": 23,
+   "complet": true,
+   "ingredients": [
+    "origan"
+   ],
+   "price": 145.385,
+   "q1": 74.906,
+   "q3": 180.0,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:red-wines",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 38,
+   "magasins": 24,
+   "complet": true,
+   "ingredients": [
+    "vin rouge"
+   ],
+   "price": 10.007,
+   "q1": 5.65,
+   "q3": 12.793,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:walnuts",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 49,
+   "magasins": 27,
+   "complet": true,
+   "ingredients": [
+    "noix"
+   ],
+   "price": 28.16,
+   "q1": 27.28,
+   "q3": 37.188,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:raisins",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 50,
+   "magasins": 23,
+   "complet": true,
+   "ingredients": [
+    "raisins secs"
+   ],
+   "price": 8.79,
+   "q1": 7.885,
+   "q3": 12.86,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:curry-powders",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 63,
+   "magasins": 38,
+   "complet": true,
+   "ingredients": [
+    "curry",
+    "curry en poudre"
+   ],
+   "price": 53.333,
+   "q1": 23.571,
+   "q3": 76.667,
+   "statut": "prix trop dispersés"
+  },
+  {
+   "tag": "en:strawberries",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 18,
+   "magasins": 12,
+   "complet": true,
+   "ingredients": [
+    "fraises"
+   ],
+   "price": 8.98,
+   "q1": 5.987,
+   "q3": 12.46,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:corn-starch",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 26,
+   "magasins": 16,
+   "complet": true,
+   "ingredients": [
+    "fécule de maïs",
+    "maïzena"
+   ],
+   "price": 3.873,
+   "q1": 3.435,
+   "q3": 4.851,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:salmons",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 61,
+   "magasins": 18,
+   "complet": true,
+   "ingredients": [
+    "saumon",
+    "pavé de saumon"
+   ],
+   "price": 25.3,
+   "q1": 20.96,
+   "q3": 29.047,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:wheat-semolinas",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 258,
+   "magasins": 62,
+   "complet": true,
+   "ingredients": [
+    "semoule"
+   ],
+   "price": 3.54,
+   "q1": 2.42,
+   "q3": 4.98,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:brown-sugars",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 72,
+   "magasins": 30,
+   "complet": true,
+   "ingredients": [
+    "sucre roux",
+    "cassonade"
+   ],
+   "price": 3.793,
+   "q1": 2.953,
+   "q3": 5.155,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:dark-chocolates",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 35,
+   "magasins": 15,
+   "complet": true,
+   "ingredients": [
+    "chocolat noir"
+   ],
+   "price": 10.45,
+   "q1": 8.95,
+   "q3": 16.95,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:shrimps",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 143,
+   "magasins": 44,
+   "complet": true,
+   "ingredients": [
+    "crevettes",
+    "crevettes décortiquées"
+   ],
+   "price": 28.475,
+   "q1": 19.833,
+   "q3": 35.333,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:chorizos",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 141,
+   "magasins": 22,
+   "complet": true,
+   "ingredients": [
+    "chorizo"
+   ],
+   "price": 8.4,
+   "q1": 8.4,
+   "q3": 14.8,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:coconut-milks",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 20,
+   "magasins": 15,
+   "complet": true,
+   "ingredients": [
+    "lait de coco"
+   ],
+   "price": 5.737,
+   "q1": 4.865,
+   "q3": 6.25,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:limes",
+   "unit": "piece",
+   "g_par_piece": null,
+   "n": 15,
+   "magasins": 9,
+   "complet": true,
+   "ingredients": [
+    "citron vert",
+    "lime"
+   ],
+   "price": 0.59,
+   "q1": 0.5,
+   "q3": 0.65,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:bananas",
+   "unit": "kg",
+   "g_par_piece": 120.0,
+   "n": 123,
+   "magasins": 62,
+   "complet": true,
+   "ingredients": [
+    "banane",
+    "bananes"
+   ],
+   "price": 1.99,
+   "q1": 1.99,
+   "q3": 2.09,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:avocados",
+   "unit": "piece",
+   "g_par_piece": null,
+   "n": 77,
+   "magasins": 39,
+   "complet": true,
+   "ingredients": [
+    "avocat"
+   ],
+   "price": 1.29,
+   "q1": 0.99,
+   "q3": 1.79,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:broccoli",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 24,
+   "magasins": 17,
+   "complet": true,
+   "ingredients": [
+    "brocoli"
+   ],
+   "price": 5.3,
+   "q1": 3.85,
+   "q3": 5.95,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:canned-tunas",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 57,
+   "magasins": 26,
+   "complet": true,
+   "ingredients": [
+    "thon au naturel",
+    "thon en boîte",
+    "thon en boîte au naturel"
+   ],
+   "price": 19.33,
+   "q1": 15.152,
+   "q3": 27.418,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:thyme",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 45,
+   "magasins": 28,
+   "complet": true,
+   "ingredients": [
+    "thym"
+   ],
+   "price": 128.125,
+   "q1": 66.929,
+   "q3": 172.667,
+   "statut": "prix trop dispersés"
+  },
+  {
+   "tag": "en:nutmeg",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 47,
+   "magasins": 26,
+   "complet": true,
+   "ingredients": [
+    "noix de muscade"
+   ],
+   "price": 121.667,
+   "q1": 56.2,
+   "q3": 178.333,
+   "statut": "prix trop dispersés"
+  },
+  {
+   "tag": "en:bay-leaf",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 0,
+   "magasins": 0,
+   "complet": true,
+   "ingredients": [
+    "laurier",
+    "feuille de laurier"
+   ],
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:oranges",
+   "unit": "kg",
+   "g_par_piece": 180.0,
+   "n": 85,
+   "magasins": 41,
+   "complet": true,
+   "ingredients": [
+    "orange"
+   ],
+   "price": 2.89,
+   "q1": 2.09,
+   "q3": 3.24,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:tofu",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 0,
+   "magasins": 0,
+   "complet": true,
+   "ingredients": [
+    "tofu ferme"
+   ],
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:quinoa",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 79,
+   "magasins": 42,
+   "complet": true,
+   "ingredients": [
+    "quinoa"
+   ],
+   "price": 8.867,
+   "q1": 6.65,
+   "q3": 10.425,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:sweet-potatoes",
+   "unit": "kg",
+   "g_par_piece": 250.0,
+   "n": 60,
+   "magasins": 41,
+   "complet": true,
+   "ingredients": [
+    "patates douces"
+   ],
+   "price": 2.79,
+   "q1": 2.49,
+   "q3": 3.99,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:dill",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 23,
+   "magasins": 19,
+   "complet": true,
+   "ingredients": [
+    "aneth"
+   ],
+   "price": 168.462,
+   "q1": 130.0,
+   "q3": 211.176,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:short-grain-rices",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 30,
+   "magasins": 12,
+   "complet": true,
+   "ingredients": [
+    "riz rond"
+   ],
+   "price": 2.42,
+   "q1": 1.765,
+   "q3": 4.19,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cider-vinegars",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 56,
+   "magasins": 32,
+   "complet": true,
+   "ingredients": [
+    "vinaigre de cidre"
+   ],
+   "price": 4.3,
+   "q1": 3.16,
+   "q3": 5.795,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:white-beans",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 77,
+   "magasins": 30,
+   "complet": true,
+   "ingredients": [
+    "haricots blancs cuits",
+    "haricots blancs en boîte",
+    "haricots blancs"
+   ],
+   "price": 2.566,
+   "q1": 2.019,
+   "q3": 3.83,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:rosemary",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 15,
+   "magasins": 11,
+   "complet": true,
+   "ingredients": [
+    "romarin"
+   ],
+   "price": 91.25,
+   "q1": 68.0,
+   "q3": 152.0,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:rye-breads",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 34,
+   "magasins": 26,
+   "complet": true,
+   "ingredients": [
+    "pain de seigle"
+   ],
+   "price": 4.71,
+   "q1": 4.18,
+   "q3": 6.015,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:corn-semolinas",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 55,
+   "magasins": 21,
+   "complet": true,
+   "ingredients": [
+    "semoule de maïs"
+   ],
+   "price": 3.925,
+   "q1": 2.96,
+   "q3": 5.04,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:buckwheat-flours",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 21,
+   "magasins": 13,
+   "complet": true,
+   "ingredients": [
+    "farine de sarrasin"
+   ],
+   "price": 3.78,
+   "q1": 2.95,
+   "q3": 5.245,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:sauerkrauts",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 77,
+   "magasins": 35,
+   "complet": true,
+   "ingredients": [
+    "choucroute",
+    "choucroute crue"
+   ],
+   "price": 6.75,
+   "q1": 4.75,
+   "q3": 10.437,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:red-lentils",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 38,
+   "magasins": 28,
+   "complet": true,
+   "ingredients": [
+    "lentilles corail"
+   ],
+   "price": 5.18,
+   "q1": 4.55,
+   "q3": 6.453,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:mussels",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 42,
+   "magasins": 22,
+   "complet": true,
+   "ingredients": [
+    "moules"
+   ],
+   "price": 11.184,
+   "q1": 7.686,
+   "q3": 22.885,
+   "statut": "prix trop dispersés"
+  },
+  {
+   "tag": "en:shallots",
+   "unit": "kg",
+   "g_par_piece": 30.0,
+   "n": 34,
+   "magasins": 28,
+   "complet": true,
+   "ingredients": [
+    "échalote",
+    "échalotes"
+   ],
+   "price": 6.24,
+   "q1": 4.75,
+   "q3": 7.96,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:chili-peppers",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 60,
+   "magasins": 29,
+   "complet": true,
+   "ingredients": [
+    "piment",
+    "piment sec",
+    "piment en flocons"
+   ],
+   "price": 66.408,
+   "q1": 46.111,
+   "q3": 107.625,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:ricotta",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 35,
+   "magasins": 17,
+   "complet": true,
+   "ingredients": [
+    "ricotta"
+   ],
+   "price": 7.52,
+   "q1": 5.72,
+   "q3": 10.24,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:vanilla-sugars",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 16,
+   "magasins": 12,
+   "complet": true,
+   "ingredients": [
+    "sucre vanillé"
+   ],
+   "price": 48.846,
+   "q1": 37.027,
+   "q3": 70.913,
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:puff-pastry-sheets",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 81,
+   "magasins": 30,
+   "complet": true,
+   "ingredients": [
+    "pâte feuilletée"
+   ],
+   "price": 6.739,
+   "q1": 5.391,
+   "q3": 7.935,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:black-peppers",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 104,
+   "magasins": 39,
+   "complet": true,
+   "ingredients": [
+    "poivre noir",
+    "poivre"
+   ],
+   "price": 61.842,
+   "q1": 47.775,
+   "q3": 89.122,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:canned-red-kidney-beans",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 78,
+   "magasins": 36,
+   "complet": true,
+   "ingredients": [
+    "haricots rouges en boîte",
+    "haricots rouges cuits",
+    "haricots rouges"
+   ],
+   "price": 4.88,
+   "q1": 3.0,
+   "q3": 7.0,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cod-fillets",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 50,
+   "magasins": 19,
+   "complet": true,
+   "ingredients": [
+    "cabillaud",
+    "filet de cabillaud"
+   ],
+   "price": 19.975,
+   "q1": 17.306,
+   "q3": 25.5,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:turmeric",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 63,
+   "magasins": 39,
+   "complet": true,
+   "ingredients": [
+    "curcuma"
+   ],
+   "price": 48.0,
+   "q1": 29.857,
+   "q3": 56.857,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:uht-creams",
+   "unit": "l",
+   "g_par_piece": null,
+   "n": 249,
+   "magasins": 57,
+   "complet": true,
+   "ingredients": [
+    "crème liquide",
+    "crème liquide entière"
+   ],
+   "price": 5.84,
+   "q1": 4.807,
+   "q3": 7.275,
+   "statut": "fiable"
+  },
+  {
+   "tag": "en:cauliflowers",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 1,
+   "magasins": 1,
+   "complet": true,
+   "ingredients": [
+    "chou-fleur"
+   ],
+   "statut": "pas assez de relevés"
+  },
+  {
+   "tag": "en:apple-compotes",
+   "unit": "kg",
+   "g_par_piece": null,
+   "n": 125,
+   "magasins": 39,
+   "complet": true,
+   "ingredients": [
+    "compote de pommes"
+   ],
+   "price": 4.225,
+   "q1": 2.887,
+   "q3": 5.361,
+   "statut": "fiable"
+  }
+ ]
+}
